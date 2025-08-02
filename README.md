@@ -40,11 +40,11 @@ Scrap collection is often an unorganized and manual process. People don't know w
 
 ## 📸 App Screenshots
 
-![Screenshot1](assets/screenshots/Screenshot 2025-08-02 234918.png)
+![Screenshot1](assets/screenshots/s1.png)
 
-![Screenshot2](assets/screenshots/Screenshot 2025-08-02 235044.png)
+![Screenshot2](assets/screenshots/s2.png)
 
-![Screenshot3](assets/screenshots/Screenshot 2025-08-02 235131.png)
+![Screenshot3](assets/screenshots/s3.png)
 
 ## 🛠️ Tech Stack
 
