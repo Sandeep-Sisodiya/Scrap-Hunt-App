@@ -29,7 +29,7 @@ This app bridges the gap between **scrap dealers** and **customers** by acting a
 
 ## 🎯 Problem Statement
 
-Scrap collection is often an unorganized and manual process. People don't know whom to contact, and scrap dealers lack a digital platform to reach potential customers.  
+Scrap collection is often an unorganized and manual process. People don't know whom to contact, and scrap dealers lack a digital platform to reach potential customers.
 **SCRAP HUNT** solves this by providing:
 
 - A unified digital platform for both customers and scrap dealers.
@@ -48,7 +48,7 @@ Scrap collection is often an unorganized and manual process. People don't know w
 
 ## 🛠️ Tech Stack
 
-- **Flutter** – Frontend Framework
+- **Flutter** – Frontend and Framework
 - **Dart** – Programming Language
 - Data Storage
 - **Google Maps API** – (for location features – upcoming)
