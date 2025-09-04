@@ -3,7 +3,7 @@
 **SCRAP HUNT** is a Flutter-based mobile application developed during our college's annual technical fest — **INNOTECH** — by **TEAM FUSION** (👨‍💻 Priyanshu Choudhary, Sanskar Gupta, and Sandeep Sisodiya).  
 This app bridges the gap between **scrap dealers** and **customers** by acting as a mediator platform, enabling easy scheduling, pickup, and communication.
 
-⚠️ *Note: This is an early prototype (raw version) aimed at demonstrating core functionality and use-case viability.*
+⚠️ *Note: This is an early prototype (a raw version) aimed at demonstrating core functionality and use-case viability.*
 
 ---
 
